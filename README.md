@@ -4,7 +4,7 @@
 
 I work across software security research, source code analysis, and open-source engineering. Alongside finding and helping resolve vulnerabilities, I develop practical tools and methodologies that make security review more systematic and reproducible.
 
-Public records currently credit my work on 31 CVEs and 2 GHSAs across nine open-source projects.
+Public records currently credit my work on 32 CVEs and 2 GHSAs across nine open-source projects.
 
 Each record below credits my contribution as a finder or reporter.
 
@@ -28,14 +28,15 @@ Each record below credits my contribution as a finder or reporter.
 |  | [CVE-2026-96285](https://www.cve.org/CVERecord?id=CVE-2026-96285) | Task data can trigger code execution inside Airflow’s Scheduler through Python object creation. |
 |  | **[CVE-2026-101031](https://www.cve.org/CVERecord?id=CVE-2026-101031)** | **A fake “what is my IP?” service makes Airflow’s example DAG run a shell command on the worker.** |
 |  | [GHSA-h6wx…3jg7](https://github.com/andreax79/airflow-code-editor/security/advisories/GHSA-h6wx-5586-3jg7) | Airflow Code Editor lets a read-only viewer upload Python that Airflow executes. |
-| **Apache Hive** | **[CVE-2026-53561](https://www.cve.org/CVERecord?id=CVE-2026-53561)** | **Hive accepts bad SAML signatures and logs anyone in as any user.** |
-| **Apache HBase** | [CVE-2026-49326](https://www.cve.org/CVERecord?id=CVE-2026-49326) | The Thrift service lets one user take over another user's scanner |
 | **Apache Impala** | **[CVE-2026-56207](https://www.cve.org/CVERecord?id=CVE-2026-56207)** | **Impala accepts the wrong signature and logs the attacker in as any chosen user.** |
 |  | **[CVE-2026-57866](https://www.cve.org/CVERecord?id=CVE-2026-57866)** | **A SQL query with “api.openai.com” anywhere in the URL makes Impala send the cluster’s AI API key to an attacker’s server.** |
 |  | **[CVE-2026-93684](https://www.cve.org/CVERecord?id=CVE-2026-93684)** | **A table alias turns a SQL query into stored XSS in another user's browser.** |
 |  | [CVE-2026-90466](https://www.cve.org/CVERecord?id=CVE-2026-90466) | JAR path traversal executes code outside the trusted folder. |
 |  | **[CVE-2026-97720](https://www.cve.org/CVERecord?id=CVE-2026-97720)** | **A JWT with any username and any non-empty signature gets full access to the Impala executor Web UI.** |
+| **Apache Hive** | **[CVE-2026-53561](https://www.cve.org/CVERecord?id=CVE-2026-53561)** | **Hive accepts bad SAML signatures and logs anyone in as any user.** |
+| **Apache HBase** | [CVE-2026-49326](https://www.cve.org/CVERecord?id=CVE-2026-49326) | The Thrift service lets one user take over another user's scanner |
 | **Apache Solr** | [CVE-2026-86312](https://www.cve.org/CVERecord?id=CVE-2026-86312) | Under some configurations, `/admin/ping` bypasses collection read and update permissions. |
+|  | [CVE-2026-48963](https://www.cve.org/CVERecord?id=CVE-2026-48963) | Solr lets read-only users overwrite documents, roll back the index, and delete backups. |
 | **FreeIPA** | [CVE-2026-14612](https://www.cve.org/CVERecord?id=CVE-2026-14612) | Off-by-one errors overflow buffers during OAuth2 device authorization |
 |  | [CVE-2026-19550](https://www.cve.org/CVERecord?id=CVE-2026-19550) | The trust refresh operation allows unauthorized LDAP writes |
 |  | [CVE-2026-115221](https://www.cve.org/CVERecord?id=CVE-2026-115221) | An enrolled host can view and revoke other identities' certificates. |
@@ -69,4 +70,4 @@ Each record below credits my contribution as a finder or reporter.
 
 Interested in application security research, source code review, or practical LLM audit workflows? Explore the projects above and their public discussions.
 
-<sub>Selected public work · Updated November 2026</sub>
+<sub>Selected public work · Updated December 2026</sub>
