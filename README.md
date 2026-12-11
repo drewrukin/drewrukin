@@ -4,7 +4,7 @@
 
 I work across software security research, source code analysis, and open-source engineering. Alongside finding and helping resolve vulnerabilities, I develop practical tools and methodologies that make security review more systematic and reproducible.
 
-Public records currently credit my work on 34 CVEs and 2 GHSAs across ten open-source projects.
+Public records currently credit my work on 35 CVEs and 2 GHSAs across ten open-source projects.
 
 Each record below credits my contribution as a finder or reporter.
 
@@ -44,7 +44,7 @@ Each record below credits my contribution as a finder or reporter.
 |  | [CVE-2026-115221](https://www.cve.org/CVERecord?id=CVE-2026-115221) | An enrolled host can view and revoke other identities' certificates. |
 | **389 Directory Server** | [CVE-2026-14969](https://www.cve.org/CVERecord?id=CVE-2026-14969) | Attribute encryption uses a static initialization vector |
 |  | [CVE-2026-15041](https://www.cve.org/CVERecord?id=CVE-2026-15041) | PBKDF2 password verification uses a non-constant-time comparison |
-|  | **[CVE-2026-150108](https://www.cve.org/CVERecord?id=CVE-2026-150108)** | **Attackers can brute-force passwords via SASL PLAIN without triggering account lockout.** |
+|  | [CVE-2026-150108](https://www.cve.org/CVERecord?id=CVE-2026-150108) | Attackers can brute-force passwords via SASL PLAIN without triggering account lockout. |
 |  | [CVE-2026-18651](https://www.cve.org/CVERecord?id=CVE-2026-18651) | A failed SASL bind keeps a locked account logged in |
 |  | [CVE-2026-19404](https://www.cve.org/CVERecord?id=CVE-2026-19404) | Anonymous LDAP clients can start or stop CleanAllRUV maintenance |
 |  | **[CVE-2026-19843](https://www.cve.org/CVERecord?id=CVE-2026-19843)** | **A crafted LDAP entry name becomes a root command when an administrator opens it.** |
