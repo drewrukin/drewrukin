@@ -4,7 +4,7 @@
 
 I work across software security research, source code analysis, and open-source engineering. Alongside finding and helping resolve vulnerabilities, I develop practical tools and methodologies that make security review more systematic and reproducible.
 
-Public records currently credit my work on 35 CVEs and 2 GHSAs across ten open-source projects.
+Public records currently credit my work on 37 CVEs and 2 GHSAs across ten open-source projects.
 
 Each record below credits my contribution as a finder or reporter.
 
@@ -28,6 +28,8 @@ Each record below credits my contribution as a finder or reporter.
 |  | [CVE-2026-96285](https://www.cve.org/CVERecord?id=CVE-2026-96285) | Task data can trigger code execution inside Airflow’s Scheduler through Python object creation. |
 |  | **[CVE-2026-101031](https://www.cve.org/CVERecord?id=CVE-2026-101031)** | **A fake “what is my IP?” service makes Airflow’s example DAG run a shell command on the worker.** |
 |  | [GHSA-h6wx…3jg7](https://github.com/andreax79/airflow-code-editor/security/advisories/GHSA-h6wx-5586-3jg7) | Airflow Code Editor lets a read-only viewer upload Python that Airflow executes. |
+|  | [CVE-2026-140278](https://www.cve.org/CVERecord?id=CVE-2026-140278) | Two `_token` cookies make Airflow logout miss one token. |
+|  | [CVE-2026-140279](https://www.cve.org/CVERecord?id=CVE-2026-140279) | A revoked Airflow token can obtain a fresh token after expiry. |
 | **Apache Impala** | **[CVE-2026-56207](https://www.cve.org/CVERecord?id=CVE-2026-56207)** | **Impala accepts the wrong signature and logs the attacker in as any chosen user.** |
 |  | **[CVE-2026-57866](https://www.cve.org/CVERecord?id=CVE-2026-57866)** | **A SQL query with “api.openai.com” anywhere in the URL makes Impala send the cluster’s AI API key to an attacker’s server.** |
 |  | **[CVE-2026-93684](https://www.cve.org/CVERecord?id=CVE-2026-93684)** | **A table alias turns a SQL query into stored XSS in another user's browser.** |
